@@ -121,6 +121,4 @@ backend/
 ## Notas
 
 - La tabla `posts` se crea automáticamente al iniciar el servidor si no existe.
-- Todos los endpoints retornan JSON en formato camel-case.
-- El código sigue convenciones camel-case para JavaScript.
 
