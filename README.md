@@ -21,12 +21,13 @@ cp .env.example .env
 
 Editar el archivo `.env` con tus credenciales de PostgreSQL:
 ```
+PORT=4000
+
 DB_HOST=localhost
 DB_PORT=5432
 DB_NAME=tcit_db
 DB_USER=postgres
 DB_PASSWORD=tu_password
-PORT=3000
 ```
 
 3. Crear la base de datos en PostgreSQL:
@@ -44,7 +45,7 @@ Para desarrollo con auto-reload:
 npm run dev
 ```
 
-El servidor estará disponible en `http://localhost:3000`
+El servidor estará disponible en `http://localhost:4000`
 
 ## Endpoints
 
